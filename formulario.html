@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Cadastre-se</title>
+</head>
+
+<body>
+    <div id="principal">
+        <img src="imagens/Capa.png" alt="Capa Danças" id="capa">
+
+        <div id="menu">
+            <a href="index.html">HOME</a> |
+            <a href="brasileira.html">DANÇAS BRASILEIRAS</a> |
+            <a href="internacional.html">DANÇAS INTERNACIONAIS</a> |
+            <a href="curiosidades.html">CURIOSIDADES</a>
+            <a href="formulario.html">CADASTRO</a>|
+            <a href="tabela.html">INFORMAÇÕES ADICIONAIS</a>
+        </div>
+
+        <div id="container">
+            <h1>Cadastro - Programa de Dança</h1>
+            <p>Preencha o formulário abaixo para se inscrever em nosso programa de dança. 💃🕺</p>
+
+            <form action="#" method="post" class="form-danca">
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" name="idade" min="5" max="100" required>
+
+                <label for="genero">Gênero:</label>
+                <select id="genero" name="genero">
+                    <option value="">Selecione</option>
+                    <option value="feminino">Feminino</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="outro">Outro</option>
+                </select>
+
+                <label for="estilo">Estilo de dança preferido:</label>
+                <select id="estilo" name="estilo">
+                    <option value="">Selecione</option>
+                    <option value="jazz">Jazz</option>
+                    <option value="samba">Samba</option>
+                    <option value="ballet">Ballet</option>
+                    <option value="hiphop">Hip Hop</option>
+                    <option value="flamenco">Flamenco</option>
+                    <option value="outro">Outro</option>
+                </select>
+
+                <label for="experiencia">Nível de experiência:</label>
+                <input type="radio" name="nivel" value="iniciante"> Iniciante
+                <input type="radio" name="nivel" value="intermediario"> Intermediário
+                <input type="radio" name="nivel" value="avancado"> Avançado
+
+                <label for="comentario">Conte-nos um pouco sobre seu interesse por dança:</label>
+                <textarea id="comentario" name="comentario" rows="4" placeholder="Escreva aqui..."></textarea>
+
+                <input type="submit" value="Enviar Cadastro">
+                <input type="reset" value="Limpar">
+            </form>
+            
+            <div id="rodape">
+                <h4>Por Manuelli Berlatto</h4>
+            </div>
+
+        </div>
+</body>
+
+</html>
+</div>
+</body>
+
+</html>
